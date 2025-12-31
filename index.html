@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      
+      * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+#percentageForm {
+  background: linear-gradient(135deg, #ffffff, #f1f1ff);
+  padding: 30px;
+  width: 360px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Labels */
+#percentageForm label {
+  color: #4b0082;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Inputs */
+#percentageForm input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #c3c3ff;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+#percentageForm input[type="number"]:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 8px rgba(118, 75, 162, 0.4);
+}
+
+/* Button */
+#percentageForm input[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#percentageForm input[type="submit"]:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(221, 36, 118, 0.5);
+}
+
+/* Output box */
+.output {
+  margin-top: 25px;
+  text-align: center;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  padding: 20px;
+  border-radius: 15px;
+  color: #fff;
+}
+
+.output h1 {
+  font-size: 22px;
+  margin: 6px 0;
+}
+
+    </style>
+      </head>
+  <body>
+    <form id="percentageForm">
+      <label for="">Total Marks </label>
+      <input type="number" id="totalMarks" />
+      <br />
+      <label for="">Obtained Marks </label>
+      <input type="number" id="obtainedMarks" />
+      <br />
+      <br />
+      <input type="submit" value="Calculate Percentage" />
+    </form>
+    <br>
+    <br>
+    <div class="output">
+    <h1 id="percentage">Percentage</h1>
+    <h1 id="grade">Grade</h1>
+    </div>
+    <script src="js.js"></script>
+  </body>
+</html>
